@@ -11,7 +11,7 @@ const TABLE_SESSIONS = 'tblhU7e1VqsE6rgDT';
 const TABLE_WAITLIST = 'tblesIMUUHhlqbl6G';
 
 const airtableHeaders = {
-  'Authorization': `Bearer ${patbGvDynayYuBDSD}`,
+  'Authorization': `Bearer ${AIRTABLE_TOKEN}`,
   'Content-Type': 'application/json'
 };
 
